@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and cache
+.venv/
+.venv_dbt/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data and generated artifacts (rebuild by running the pipeline)
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.pbix
+extract_state.json
+manifest.json
+
+# dbt
+dvf_dbt/target/
+dvf_dbt/logs/
+dvf_dbt/.user.yml
+dvf_dbt/dbt_packages/

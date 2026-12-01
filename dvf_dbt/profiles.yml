@@ -1,0 +1,11 @@
+dvf_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: sqlite
+      threads: 1
+      database: "dvf_cote_azur"
+      schema: "main"
+      schemas_and_paths:
+        main: "../dvf_cote_azur.db"
+      schema_directory: ".."

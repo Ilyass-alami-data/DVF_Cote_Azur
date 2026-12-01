@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: dvf_warehouse
+    schema: main
+    description: "Entrepôt SQLite alimenté par le pipeline ETL Python (couche Gold)."
+    tables:
+      - name: fact_ventes
+        description: "Table de faits des transactions immobilières validées."
+      - name: dim_commune
+        description: "Dimension géographique des communes (06 et 83)."
+      - name: dim_type_bien
+        description: "Dimension des catégories de logements (Maison, Appartement)."
+      - name: dim_date
+        description: "Dimension calendrier des actes notariés."

@@ -1,0 +1,17 @@
+services:
+  airflow-standalone:
+    build: .
+    container_name: dvf_airflow_pipeline
+    ports:
+      - "8080:8080"
+    environment:
+      - AIRFLOW__CORE__EXECUTOR=SequentialExecutor
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - _AIRFLOW_DB_MIGRATE=true
+      - _AIRFLOW_WWW_USER_CREATE=true
+      - _AIRFLOW_WWW_USER_USERNAME=${AIRFLOW_ADMIN_USER:-airflow}
+      - _AIRFLOW_WWW_USER_PASSWORD=${AIRFLOW_ADMIN_PASSWORD:-airflow}
+    volumes:
+      - .:/opt/airflow/project
+      - ./dags:/opt/airflow/dags
+    command: standalone

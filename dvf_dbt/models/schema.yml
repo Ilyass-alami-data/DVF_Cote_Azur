@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: mart_palmares_communes
+    description: "Classement et poids économique des communes par département (06 et 83)."
+    columns:
+      - name: nom_commune
+        description: "Nom officiel de la commune."
+        data_tests:
+          - not_null
+      - name: rang_prix_dept
+        description: "Rang de la commune sur le prix au m² moyen dans son département."
+        data_tests:
+          - not_null
+      - name: code_departement
+        description: "Code INSEE du département."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['06', '83']
+
+  - name: mart_opportunites_immobilieres
+    description: "Segmentation des transactions par rapport au prix au m² moyen départemental."
+    columns:
+      - name: id_mutation
+        description: "Identifiant unique de la transaction notariale."
+        data_tests:
+          - unique
+          - not_null
+      - name: segment_marche
+        description: "Catégorie tarifaire du bien par rapport à la référence locale."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Decote', 'Prestige', 'Marche']
