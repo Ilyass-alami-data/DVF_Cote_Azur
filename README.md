@@ -13,12 +13,12 @@
 
 ---
 
-## Business Ticket & Problem Statement
+## Project Context & Problem Statement
 
 | Field | Details |
 | :--- | :--- |
-| **Ticket** | `[DATA-104]` Productionizing French Riviera (`06` & `83`) real estate market analytics |
-| **Client / Need** | Real estate investment firm seeking to identify undervalued properties and track price/m² dispersion per municipality without manual Excel processing. |
+| **Project** | `[DATA-104]` Productionizing French Riviera (`06` & `83`) real estate market analytics |
+| **Use case** | Real estate investment firm seeking to identify undervalued properties and track price/m² dispersion per municipality without manual Excel processing. |
 | **Problem Statement** | Raw public DVF datasets contain over **40% anomalies** (multi-lot transactions without built area, outlier prices, out-of-scope properties) that skew averages. The goal was to build an **idempotent, auditable, and automated** pipeline ready for **Microsoft Azure** migration. |
 
 ---

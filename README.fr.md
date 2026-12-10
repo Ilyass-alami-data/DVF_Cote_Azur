@@ -13,12 +13,12 @@
 
 ---
 
-## Ticket Métier & Problématique
+## Contexte du Projet & Problématique
 
 | Champ | Détail |
 | :--- | :--- |
-| **Ticket** | `[DATA-104]` Industrialisation du suivi du marché immobilier Côte d'Azur (`06` & `83`) |
-| **Client / Besoin** | Cabinet d'investissement immobilier souhaitant détecter les biens sous-évalués et suivre la dispersion des prix/m² par commune sans retraitement manuel sous Excel. |
+| **Projet** | `[DATA-104]` Industrialisation du suivi du marché immobilier Côte d'Azur (`06` & `83`) |
+| **Cas d'usage** | Cabinet d'investissement immobilier souhaitant détecter les biens sous-évalués et suivre la dispersion des prix/m² par commune sans retraitement manuel sous Excel. |
 | **Problématique** | Les données publiques DVF brutes comportent plus de **40 % d'anomalies** (mutations multi-lots sans surface bâtie, prix aberrants, locaux hors périmètre) qui faussent les moyennes. Il fallait bâtir un pipeline **idempotent, auditable et automatisé**, prêt pour une migration **Microsoft Azure**. |
 
 ---
